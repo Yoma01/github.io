@@ -1,6 +1,6 @@
 #### Google Cybersecurity Professional Certificate
 <p align="center">
-  <img src="/github.io/static/assets/img/GCP.png" alt="AIGP certification" width="500"/>
+  <img src="/github.io/static/assets/img/GCP.png" alt="GCP certification" width="500"/>
 </p>
 
 #### Artificial Intelligence Governance Practitioner (AIGP)
