@@ -2,6 +2,7 @@
 <p align="center">
   <img src="/github.io/static/assets/img/GCP.png" alt="AIGP certification" width="500"/>
 </p>
+
 #### Artificial Intelligence Governance Practitioner (AIGP)
 <p align="center">
   <img src="/github.io/static/assets/img/AIGP_certificate.png" alt="AIGP certification" width="500"/>
